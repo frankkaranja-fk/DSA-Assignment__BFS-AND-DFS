@@ -30,5 +30,3 @@ DFS Traversal: A B D E F C
 ### Programming Language
 C++
 
-### Author
-Your Name
